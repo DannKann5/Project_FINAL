@@ -22,7 +22,7 @@ public class Keranjang {
             if (barang[i] == b) {
                 jumlah[i] += jml;
                 System.out.println("Jumlah " + b.getNama() + " di keranjang jadi " + jumlah[i]);
-                return;
+                return; 
             }
         }
 

@@ -4,7 +4,7 @@ public class barangHarga {
     private String kategori;
     private double harga;
 
-    public barangHarga(String namaBarang, String kodeBarang, String kategoriBarang, double hargaBarang, int stokBarang) {
+    public barangHarga(String namaBarang, String kodeBarang, String kategoriBarang, double hargaBarang) {
         nama = namaBarang;
         kode = kodeBarang;
         kategori = kategoriBarang;

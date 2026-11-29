@@ -16,10 +16,10 @@ public class belanjaMain {
         Scanner sc = new Scanner(System.in);
 
         // Instansiasi barang
-        barangHarga chiki = new barangHarga("Chiki", "SN01", "Snack", 3000, 24);
-        barangHarga gelang = new barangHarga("Gelang", "AR01", "Aksesoris", 2000, 10);
-        barangHarga gtgkunci = new barangHarga("Gantungan Kunci", "AR02", "Aksesoris", 5000, 10);
-        barangHarga tehpucuk = new barangHarga("Teh Pucuk", "MN01", "Minuman", 5000, 24);
+        barangHarga chiki = new barangHarga("Chiki", "SN01", "Snack", 3000);
+        barangHarga gelang = new barangHarga("Gelang", "AR01", "Aksesoris", 2000);
+        barangHarga gtgkunci = new barangHarga("Gantungan Kunci", "AR02", "Aksesoris", 5000);
+        barangHarga tehpucuk = new barangHarga("Teh Pucuk", "MN01", "Minuman", 5000);
         barangHarga[] daftar = { chiki, gelang, gtgkunci, tehpucuk };
 
         // Objek fitur (dibuat SATU kali)
